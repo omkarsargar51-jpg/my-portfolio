@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omkar Sargar — AI &amp; Data Science Engineer</title>
+<meta name="description" content="Portfolio of Omkar Sargar — final-year B.E. student in Artificial Intelligence &amp; Data Science, building applied ML, computer vision and full-stack projects.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<canvas id="net-canvas"></canvas>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="bracket">&lt;</span>O.S<span class="bracket">/&gt;</span><span class="cursor"></span></a>
+    <nav class="nav-links">
+      <a href="index.html"><span class="num">00</span>Home</a>
+      <a href="about.html"><span class="num">01</span>About</a>
+      <a href="skills.html"><span class="num">02</span>Skills</a>
+      <a href="projects.html"><span class="num">03</span>Projects</a>
+      <a href="contact.html"><span class="num">04</span>Contact</a>
+    </nav>
+    <a href="contact.html" class="nav-cta">Hire Me</a>
+    <button class="nav-burger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="status-pill"><span class="status-dot"></span>open to internships &amp; full-time roles · 2027 grad</div>
+        <div class="type-line">// <span data-typer='["building intelligent systems","training models that ship","turning data into decisions"]'></span><span style="color:var(--cyan)">_</span></div>
+        <h1>Hi, I'm Omkar —<br><span class="grad">AI &amp; Data Science</span><br>Engineer in training.</h1>
+        <p class="lede">Final-year B.E. student building <strong>applied ML, computer vision and full-stack</strong> systems — from a voice assistant that runs real OS commands to production-style web apps. Currently sharpening skills as a Python Developer Intern at StaxTech.</p>
+        <div class="btn-row">
+          <a href="projects.html" class="btn btn-primary">View Projects <span class="arrow">→</span></a>
+          <a href="contact.html" class="btn btn-ghost">Get in Touch</a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <div class="n mono"><span data-count="2">0</span><span class="unit">+</span></div>
+            <div class="l">Shipped Projects</div>
+          </div>
+          <div>
+            <div class="n mono"><span data-count="4">0</span><span class="unit">+</span></div>
+            <div class="l">Core Languages</div>
+          </div>
+          <div>
+            <div class="n mono"><span data-count="1">0</span><span class="unit">mo</span></div>
+            <div class="l">Industry Internship</div>
+          </div>
+          <div>
+            <div class="n mono"><span data-count="2027">0</span></div>
+            <div class="l">Graduation Year</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-visual-3d" id="hero-visual-3d">
+          <canvas id="hero-net"></canvas>
+        </div>
+        <div class="orbit" aria-hidden="true">
+          <div class="orbit-scene">
+            <div class="orbit-ring r1"></div>
+            <div class="orbit-ring r2"></div>
+            <div class="orbit-ring r3"></div>
+            <div class="orbit-core"></div>
+          </div>
+        </div>
+        <div class="hero-visual-tag mono">net.active() — live</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== QUICK ABOUT ===== -->
+  <section class="tight">
+    <div class="container">
+      <div class="eyebrow"><span class="blink"></span>cat about.md</div>
+      <div class="reveal" style="display:grid; grid-template-columns:1.3fr 1fr; gap:48px; align-items:start;">
+        <h2 style="font-size:clamp(24px,3vw,32px); font-weight:500; color:var(--text-dim); line-height:1.5;">
+          I'm an <span style="color:var(--text)">AI &amp; Data Science undergrad</span> at A.C. Patil College of Engineering, graduating <span style="color:var(--text)">May 2027</span>. I like taking models out of notebooks and into things people can actually use — voice interfaces, dashboards, full-stack apps wired to real APIs and databases.
+        </h2>
+        <div class="card">
+          <div class="mono" style="font-size:13px; color:var(--text-faint); margin-bottom:14px;">education.json</div>
+          <p style="font-family:var(--f-mono); font-size:13.5px; color:var(--text-dim); line-height:1.9;">
+            degree: <span style="color:var(--text)">B.E. — AI &amp; Data Science</span><br>
+            college: <span style="color:var(--text)">A.C. Patil College of Engg.</span><br>
+            location: <span style="color:var(--text)">Navi Mumbai, India</span><br>
+            grad_year: <span style="color:var(--cyan)">2027</span>
+          </p>
+          <a href="about.html" style="display:inline-flex; margin-top:18px; font-family:var(--f-mono); font-size:13px; color:var(--cyan);">read full bio →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS TEASER ===== -->
+  <section class="tight">
+    <div class="container">
+      <div class="eyebrow"><span class="blink"></span>ls stack/</div>
+      <div class="section-head reveal">
+        <h2>A stack built for ML <em style="font-style:normal;color:var(--cyan)">and</em> the apps around it</h2>
+        <p>Languages, frameworks and tools I reach for day to day.</p>
+      </div>
+      <div class="reveal-stagger" style="display:flex; flex-wrap:wrap; gap:12px;">
+        <span class="chip mono">Python</span>
+        <span class="chip mono">TensorFlow</span>
+        <span class="chip mono">OpenCV</span>
+        <span class="chip mono">Java</span>
+        <span class="chip mono">C++</span>
+        <span class="chip mono">SQL</span>
+        <span class="chip mono">MySQL</span>
+        <span class="chip mono">MongoDB</span>
+        <span class="chip mono">React</span>
+        <span class="chip mono">Firebase</span>
+        <span class="chip mono">Git &amp; GitHub</span>
+      </div>
+      <a href="skills.html" style="display:inline-flex; margin-top:28px; font-family:var(--f-mono); font-size:13px; color:var(--cyan);">see full skill breakdown →</a>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED PROJECTS ===== -->
+  <section class="tight">
+    <div class="container">
+      <div class="eyebrow"><span class="blink"></span>ls projects/ --featured</div>
+      <div class="section-head reveal">
+        <h2>Recent builds</h2>
+        <p>Two projects that span the stack — AI on one end, full product on the other.</p>
+      </div>
+
+      <div class="reveal-stagger" style="display:grid; grid-template-columns:1fr 1fr; gap:24px;">
+        <a href="projects.html#sifra" class="card tilt proj-card">
+          <div class="proj-card-top mono">
+            <span class="dot"></span> sifra-voice-assistant.py
+          </div>
+          <h3 style="font-size:21px; margin:18px 0 10px;">Sifra — Voice Assistant</h3>
+          <p style="color:var(--text-dim); font-size:14.5px; margin-bottom:18px;">Voice-activated assistant with real-time speech recognition that executes system tasks, runs web searches, and sets reminders.</p>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">Speech Recognition</span><span class="tag">NLP</span>
+          </div>
+        </a>
+        <a href="projects.html#netflix" class="card tilt proj-card">
+          <div class="proj-card-top mono">
+            <span class="dot" style="background:var(--violet)"></span> netflix-clone.jsx
+          </div>
+          <h3 style="font-size:21px; margin:18px 0 10px;">Netflix Clone</h3>
+          <p style="color:var(--text-dim); font-size:14.5px; margin-bottom:18px;">Full-stack streaming UI with Firebase auth &amp; Firestore, live data from the TMDb API, and client-side routing.</p>
+          <div class="tag-row">
+            <span class="tag">React</span><span class="tag">Firebase</span><span class="tag">TMDb API</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="tight">
+    <div class="container">
+      <div class="reveal tilt" style="border:1px solid var(--line); border-radius:14px; padding:56px; text-align:center; background:linear-gradient(160deg, rgba(45,217,255,0.06), rgba(155,123,255,0.05));">
+        <div class="eyebrow" style="justify-content:center;"><span class="blink"></span>contact --init</div>
+        <h2 style="font-size:clamp(24px,3.4vw,36px); margin-bottom:16px;">Got a role, project, or just want to talk AI?</h2>
+        <p style="color:var(--text-dim); max-width:480px; margin:0 auto 32px;">I reply fast — email, LinkedIn, or the form on the contact page all work.</p>
+        <div class="btn-row" style="justify-content:center;">
+          <a href="contact.html" class="btn btn-primary">Let's Talk <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <span class="mono">© 2026 Omkar Sargar — built from scratch, no template.</span>
+    <div class="footer-links">
+      <a href="https://github.com/omkarsargar51-jpg" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/omkar-sargar-173691353" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:omkarsargar51@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

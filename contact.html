@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Omkar Sargar</title>
+<meta name="description" content="Get in touch with Omkar Sargar — AI &amp; Data Science engineering student, open to internships and full-time roles.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<canvas id="net-canvas"></canvas>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="bracket">&lt;</span>O.S<span class="bracket">/&gt;</span><span class="cursor"></span></a>
+    <nav class="nav-links">
+      <a href="index.html"><span class="num">00</span>Home</a>
+      <a href="about.html"><span class="num">01</span>About</a>
+      <a href="skills.html"><span class="num">02</span>Skills</a>
+      <a href="projects.html"><span class="num">03</span>Projects</a>
+      <a href="contact.html"><span class="num">04</span>Contact</a>
+    </nav>
+    <a href="contact.html" class="nav-cta">Hire Me</a>
+    <button class="nav-burger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="min-height:42vh; align-items:flex-end; padding-bottom:60px;">
+    <div class="container">
+      <div class="eyebrow"><span class="blink"></span>contact --init</div>
+      <h1 style="font-size:clamp(36px,5.4vw,58px); max-width:780px;">Let's <span class="grad">build something</span>.</h1>
+      <p style="color:var(--text-dim); font-size:17px; max-width:560px; margin-top:18px;">Open to internships, full-time roles, and interesting collaborations. Reach out below.</p>
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="container" style="display:grid; grid-template-columns:1fr 1.2fr; gap:48px; align-items:start;">
+
+      <!-- contact details -->
+      <div class="reveal">
+        <div class="status-pill" style="margin-bottom:32px;"><span class="status-dot"></span>currently available — internships &amp; full-time</div>
+
+        <div class="contact-row">
+          <div class="contact-row-icon">@</div>
+          <div>
+            <div class="mono" style="font-size:12px; color:var(--text-faint);">email</div>
+            <a href="mailto:omkarsargar51@gmail.com" style="font-size:15.5px;">omkarsargar51@gmail.com</a>
+          </div>
+          <button id="copy-email" class="mono copy-btn">copy</button>
+        </div>
+
+        <div class="contact-row">
+          <div class="contact-row-icon">#</div>
+          <div>
+            <div class="mono" style="font-size:12px; color:var(--text-faint);">phone</div>
+            <a href="tel:+919322623411" style="font-size:15.5px;">+91 93226 23411</a>
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <div class="contact-row-icon">in</div>
+          <div>
+            <div class="mono" style="font-size:12px; color:var(--text-faint);">linkedin</div>
+            <a href="https://www.linkedin.com/in/omkar-sargar-173691353" target="_blank" rel="noopener" style="font-size:15.5px;">omkar-sargar-173691353</a>
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <div class="contact-row-icon">&lt;/&gt;</div>
+          <div>
+            <div class="mono" style="font-size:12px; color:var(--text-faint);">github</div>
+            <a href="https://github.com/omkarsargar51-jpg" target="_blank" rel="noopener" style="font-size:15.5px;">omkarsargar51-jpg</a>
+          </div>
+        </div>
+
+        <div class="contact-row" style="border-bottom:none;">
+          <div class="contact-row-icon">◎</div>
+          <div>
+            <div class="mono" style="font-size:12px; color:var(--text-faint);">based in</div>
+            <span style="font-size:15.5px;">Navi Mumbai, India</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- form -->
+      <div class="card reveal">
+        <div class="mono" style="font-size:13px; color:var(--text-faint); margin-bottom:6px;">send_message.py</div>
+        <form id="contact-form" novalidate>
+          <label class="field">
+            <span class="mono field-label">name</span>
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+          <label class="field">
+            <span class="mono field-label">email</span>
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label class="field">
+            <span class="mono field-label">message</span>
+            <textarea name="message" rows="5" placeholder="What would you like to build, ask, or discuss?" required></textarea>
+          </label>
+          <div style="display:flex; align-items:center; justify-content:space-between; margin-top:8px; flex-wrap:wrap; gap:14px;">
+            <button type="submit" class="btn btn-primary">Send Message <span class="arrow">→</span></button>
+            <span id="form-status" class="mono" style="font-size:12.5px; color:var(--text-faint);"></span>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <span class="mono">© 2026 Omkar Sargar — built from scratch, no template.</span>
+    <div class="footer-links">
+      <a href="https://github.com/omkarsargar51-jpg" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/omkar-sargar-173691353" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:omkarsargar51@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
